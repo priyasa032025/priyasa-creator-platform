@@ -575,4 +575,4 @@ MIT License - Priyasa Affiliate Program
 **Status:** MVP Ready (Admin Panel)
 **Last Updated:** January 28, 2026
 #   p r i y a s a _ a f f i l i a t e  
- 
+ "# priyasa_affiliate" 
